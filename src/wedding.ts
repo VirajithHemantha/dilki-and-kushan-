@@ -43,4 +43,4 @@ export const details: Record<Lang, typeof en> = { en, si };
  * Google Apps Script Web App URL (ends in /exec).
  * Deploy Code.ts from the wedding's Google Sheet, then paste the URL here.
  */
-export const SCRIPT_URL = "";
+export const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbx0PLNOqvzBbdS82JvoS8tr4p1YelqSBfZLEh2uizgdaJjW6MrEqVKfkjyUD-8F_n-a/exec";
